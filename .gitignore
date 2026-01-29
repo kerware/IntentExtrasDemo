@@ -1,0 +1,4 @@
+# Project exclude paths
+/.gradle/
+/receiver/build/
+/sender/build/
